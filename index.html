@@ -1,994 +1,248 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Rajay Ajay Jain — Data Analyst</title>
-<meta name="description" content="Portfolio of Rajay Ajay Jain, Data Analyst — SQL, Python, Power BI, ETL pipelines and analytics storytelling." />
-
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="Rajay Ajay Jain" />
-<meta property="og:title" content="Rajay Ajay Jain — Data Analyst" />
-<meta property="og:description" content="I turn raw data into decisions people can act on. SQL, Python, Power BI and ETL pipelines." />
-<meta property="og:url" content="https://rajayjain.dev/" />
-<meta property="og:image" content="https://rajayjain.dev/og.png" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Rajay Ajay Jain — Data Analyst" />
-<meta name="twitter:description" content="I turn raw data into decisions people can act on." />
-<meta name="twitter:image" content="https://rajayjain.dev/og.png" />
-<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rajay Ajay Jain — Data Analyst | SQL, Databricks, Snowflake</title>
+<meta name="description" content="Portfolio of Rajay Ajay Jain, Data Analyst — SQL, Python, PySpark, Databricks, Snowflake, lakehouse and ETL/ELT pipelines, Power BI and Tableau.">
+<meta name="keywords" content="Data Analyst, SQL, PySpark, Spark SQL, Databricks, Snowflake, Lakehouse, Delta Lake, Medallion Architecture, ETL, ELT, Power BI, Tableau, Goa, India">
+<meta property="og:title" content="Rajay Ajay Jain — Data Analyst | SQL, Databricks, Snowflake">
+<meta property="og:description" content="I turn raw data into decisions people can act on — from lakehouse pipelines to dashboards.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Raleway:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:JetBrains Mono,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.visible{visibility:visible}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0}.inset-x-0{left:0;right:0}.inset-y-0{top:0;bottom:0}.-left-40{left:-10rem}.-left-8{left:-2rem}.-right-32{right:-8rem}.-top-40{top:-10rem}.bottom-0{bottom:0}.bottom-2{bottom:.5rem}.left-1{left:.25rem}.left-1\/3{left:33.333333%}.left-\[7px\]{left:7px}.top-0{top:0}.top-1{top:.25rem}.top-1\.5{top:.375rem}.top-2{top:.5rem}.top-72{top:18rem}.-z-10{z-index:-10}.z-50{z-index:50}.z-\[100\]{z-index:100}.mx-3{margin-left:.75rem;margin-right:.75rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-14{margin-bottom:3.5rem}.mb-16{margin-bottom:4rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.ml-3{margin-left:.75rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-10{margin-top:2.5rem}.mt-12{margin-top:3rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.mt-9{margin-top:2.25rem}.line-clamp-3{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-1{height:.25rem}.h-1\.5{height:.375rem}.h-2{height:.5rem}.h-3{height:.75rem}.h-3\.5{height:.875rem}.h-56{height:14rem}.h-\[420px\]{height:420px}.h-\[480px\]{height:480px}.h-\[520px\]{height:520px}.h-\[700px\]{height:700px}.h-full{height:100%}.min-h-\[280px\]{min-height:280px}.w-1{width:.25rem}.w-1\.5{width:.375rem}.w-1\/2{width:50%}.w-2{width:.5rem}.w-3{width:.75rem}.w-3\.5{width:.875rem}.w-56{width:14rem}.w-\[420px\]{width:420px}.w-\[480px\]{width:480px}.w-\[520px\]{width:520px}.w-px{width:1px}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.max-w-6xl{max-width:72rem}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-xl{max-width:36rem}.shrink-0{flex-shrink:0}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-12{gap:3rem}.gap-14{gap:3.5rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-12>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(3rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(3rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.scroll-smooth{scroll-behavior:smooth}.whitespace-nowrap{white-space:nowrap}.whitespace-pre-wrap{white-space:pre-wrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-border{--tw-border-opacity:1;border-color:rgb(35 43 69/var(--tw-border-opacity,1))}.border-border\/60{border-color:rgba(35,43,69,.6)}.border-border\/70{border-color:rgba(35,43,69,.7)}.border-cyan{--tw-border-opacity:1;border-color:rgb(34 211 238/var(--tw-border-opacity,1))}.border-cyan\/30{border-color:rgba(34,211,238,.3)}.border-primary{--tw-border-opacity:1;border-color:rgb(79 110 247/var(--tw-border-opacity,1))}.border-violet{--tw-border-opacity:1;border-color:rgb(139 92 246/var(--tw-border-opacity,1))}.bg-\[\#27C93F\]{--tw-bg-opacity:1;background-color:rgb(39 201 63/var(--tw-bg-opacity,1))}.bg-\[\#FF5F56\]{--tw-bg-opacity:1;background-color:rgb(255 95 86/var(--tw-bg-opacity,1))}.bg-\[\#FFBD2E\]{--tw-bg-opacity:1;background-color:rgb(255 189 46/var(--tw-bg-opacity,1))}.bg-base{--tw-bg-opacity:1;background-color:rgb(11 15 25/var(--tw-bg-opacity,1))}.bg-cyan{--tw-bg-opacity:1;background-color:rgb(34 211 238/var(--tw-bg-opacity,1))}.bg-cyan\/10{background-color:rgba(34,211,238,.1)}.bg-cyan\/5{background-color:rgba(34,211,238,.05)}.bg-elevated{--tw-bg-opacity:1;background-color:rgb(16 21 42/var(--tw-bg-opacity,1))}.bg-primary{--tw-bg-opacity:1;background-color:rgb(79 110 247/var(--tw-bg-opacity,1))}.bg-primary\/25{background-color:rgba(79,110,247,.25)}.bg-violet{--tw-bg-opacity:1;background-color:rgb(139 92 246/var(--tw-bg-opacity,1))}.bg-violet\/20{background-color:rgba(139,92,246,.2)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/\[0\.02\]{background-color:hsla(0,0%,100%,.02)}.bg-gradient-to-b{background-image:linear-gradient(to bottom,var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right,var(--tw-gradient-stops))}.from-primary{--tw-gradient-from:#4f6ef7 var(--tw-gradient-from-position);--tw-gradient-to:rgba(79,110,247,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-violet{--tw-gradient-to:rgba(139,92,246,0) var(--tw-gradient-via-position);--tw-gradient-stops:var(--tw-gradient-from),#8b5cf6 var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-cyan{--tw-gradient-to:#22d3ee var(--tw-gradient-to-position)}.to-cyan\/40{--tw-gradient-to:rgba(34,211,238,.4) var(--tw-gradient-to-position)}.to-violet{--tw-gradient-to:#8b5cf6 var(--tw-gradient-to-position)}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0{padding-top:0;padding-bottom:0}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-24{padding-top:6rem;padding-bottom:6rem}.py-28{padding-top:7rem;padding-bottom:7rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-24{padding-bottom:6rem}.pl-8{padding-left:2rem}.pt-2{padding-top:.5rem}.pt-40{padding-top:10rem}.text-center{text-align:center}.font-body{font-family:Inter,sans-serif}.font-display{font-family:Space Grotesk,sans-serif}.font-mono{font-family:JetBrains Mono,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[13px\]{font-size:13px}.text-\[15px\]{font-size:15px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-\[1\.08\]{line-height:1.08}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wide{letter-spacing:.025em}.tracking-widest{letter-spacing:.1em}.text-cyan{--tw-text-opacity:1;color:rgb(34 211 238/var(--tw-text-opacity,1))}.text-ink{--tw-text-opacity:1;color:rgb(231 234 246/var(--tw-text-opacity,1))}.text-muted{--tw-text-opacity:1;color:rgb(139 147 172/var(--tw-text-opacity,1))}.text-primary{--tw-text-opacity:1;color:rgb(79 110 247/var(--tw-text-opacity,1))}.text-violet{--tw-text-opacity:1;color:rgb(139 92 246/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-60{opacity:.6}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-2xl,.shadow-glow{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-glow{--tw-shadow:0 0 40px -8px rgba(79,110,247,.45);--tw-shadow-colored:0 0 40px -8px var(--tw-shadow-color)}.blur{--tw-blur:blur(8px)}.blur,.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-filter{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-700{transition-duration:.7s}.ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.ease-out{transition-timing-function:cubic-bezier(0,0,.2,1)}.selection\:bg-primary\/40 ::-moz-selection{background-color:rgba(79,110,247,.4)}.selection\:bg-primary\/40 ::selection{background-color:rgba(79,110,247,.4)}.selection\:text-white ::-moz-selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:text-white ::selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:bg-primary\/40::-moz-selection{background-color:rgba(79,110,247,.4)}.selection\:bg-primary\/40::selection{background-color:rgba(79,110,247,.4)}.selection\:text-white::-moz-selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:border-primary\/50:hover{border-color:rgba(79,110,247,.5)}.hover\:border-violet\/50:hover{border-color:rgba(139,92,246,.5)}.hover\:text-ink:hover{--tw-text-opacity:1;color:rgb(231 234 246/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}@media (min-width:640px){.sm\:-left-10{left:-2.5rem}.sm\:left-\[9px\]{left:9px}.sm\:block{display:block}.sm\:flex{display:flex}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:p-6{padding:1.5rem}.sm\:px-7{padding-left:1.75rem;padding-right:1.75rem}.sm\:px-8{padding-left:2rem;padding-right:2rem}.sm\:pl-10{padding-left:2.5rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:text-5xl{font-size:3rem;line-height:1}}@media (min-width:1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.lg\:grid-cols-\[0\.4fr_0\.6fr\]{grid-template-columns:.4fr .6fr}.lg\:grid-cols-\[1\.1fr_0\.9fr\]{grid-template-columns:1.1fr .9fr}.lg\:text-6xl{font-size:3.75rem;line-height:1}}
-</style>
-
-<style>
-  :root{ --bg:#0B0F19; }
-  *{ scrollbar-width: thin; scrollbar-color: #3A4266 transparent; }
-  ::-webkit-scrollbar{ width:8px; height:8px; }
-  ::-webkit-scrollbar-thumb{ background:#2A3252; border-radius:8px; }
-  html,body{ background:var(--bg); }
-  body{ font-family:'Inter', sans-serif; }
-
-  @media (prefers-reduced-motion: reduce){
-    *{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important; }
-  }
-
-  .grid-backdrop{
-    background-image:
-      linear-gradient(rgba(139,147,172,0.06) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(139,147,172,0.06) 1px, transparent 1px);
-    background-size: 48px 48px;
-    mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 40%, transparent 90%);
-  }
-
-  .glow-orb{ position:absolute; border-radius:9999px; filter:blur(90px); pointer-events:none; }
-
-  .glass{
-    background: rgba(20,26,48,0.55);
-    border: 1px solid rgba(139,147,172,0.14);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-  }
-
-  #scroll-progress{
-    position:fixed; top:0; left:0; height:3px; width:0%;
-    background: linear-gradient(90deg, #4F6EF7, #8B5CF6, #22D3EE);
-    box-shadow: 0 0 12px rgba(79,110,247,0.8);
-    z-index:60; transition: width 0.08s linear;
-  }
-
-  .caret{
-    display:inline-block; width:9px; height:1.15em; background:#22D3EE;
-    vertical-align:text-bottom; margin-left:2px;
-    animation: blink 1s steps(1) infinite;
-    box-shadow: 0 0 8px rgba(34,211,238,0.8);
-  }
-  @keyframes blink{ 50%{ opacity:0; } }
-
-  .reveal{ opacity:0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
-  .reveal.in{ opacity:1; transform: translateY(0); }
-
-  .nav-link{ position:relative; }
-  .nav-link::after{
-    content:''; position:absolute; left:0; bottom:-4px; width:0%; height:1px;
-    background: linear-gradient(90deg,#4F6EF7,#22D3EE); transition: width 0.25s ease;
-  }
-  .nav-link:hover::after{ width:100%; }
-
-  .skill-fill{ width:0%; transition: width 1.1s cubic-bezier(.16,1,.3,1); }
-
-  .lift-card{ transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease; }
-  .lift-card:hover{ transform: translateY(-6px); border-color: rgba(79,110,247,0.5); box-shadow: 0 20px 45px -18px rgba(79,110,247,0.35); }
-
-  .dot{ width:11px; height:11px; border-radius:9999px; }
-
-  .pulse-dot{ animation: pulse-ring 2.4s ease-out infinite; }
-  @keyframes pulse-ring{
-    0%{ box-shadow: 0 0 0 0 rgba(79,110,247,0.55); }
-    70%{ box-shadow: 0 0 0 10px rgba(79,110,247,0); }
-    100%{ box-shadow: 0 0 0 0 rgba(79,110,247,0); }
-  }
-
-  .text-gradient{
-    background: linear-gradient(90deg,#4F6EF7,#8B5CF6 55%,#22D3EE);
-    -webkit-background-clip:text; background-clip:text; color:transparent;
-  }
-
-  /* ── Animated gradient for the payoff word ── */
-  .text-gradient-animated{
-    background: linear-gradient(90deg, #4F6EF7 0%, #8B5CF6 35%, #22D3EE 55%, #8B5CF6 75%, #4F6EF7 100%);
-    background-size: 250% 100%;
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    animation: grad-sweep 8s ease-in-out infinite;
-  }
-  @keyframes grad-sweep{
-    0%, 100% { background-position: 0% 50%; }
-    50%      { background-position: 100% 50%; }
-  }
-
-  /* ── Hero sequenced entrance ── */
-  #hero-seq .hs{
-    opacity: 0;
-    transform: translateY(18px);
-    transition: opacity 0.75s ease, transform 0.85s cubic-bezier(.16,1,.3,1);
-    will-change: opacity, transform;
-  }
-  #hero-seq.in .hs{ opacity: 1; transform: translateY(0); }
-  #hero-seq.in .hs-1{ transition-delay: 0.05s; }
-  #hero-seq.in .hs-3{ transition-delay: 0.62s; }
-  #hero-seq.in .hs-4{ transition-delay: 0.74s; }
-  #hero-seq.in .hs-5{ transition-delay: 0.86s; }
-  #hero-seq.in .hs-console{ transition-delay: 0.3s; }
-
-  /* ── Hero headline line reveal (masked slide-up) ── */
-  .hero-line{
-    display: block;
-    overflow: hidden;
-    padding-bottom: 0.2em;
-    margin-bottom: -0.2em;
-  }
-  .hero-line-inner{
-    display: inline-block;
-    transform: translateY(115%);
-    transition: transform 1.15s cubic-bezier(.16,1,.3,1);
-    will-change: transform;
-  }
-  #hero-seq.in .hero-line:nth-child(1) .hero-line-inner{ transform: translateY(0); transition-delay: 0.12s; }
-  #hero-seq.in .hero-line:nth-child(2) .hero-line-inner{ transform: translateY(0); transition-delay: 0.24s; }
-  #hero-seq.in .hero-line:nth-child(3) .hero-line-inner{ transform: translateY(0); transition-delay: 0.36s; }
-
-  .btn-primary{ transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease; }
-  .btn-primary:hover{ transform: translateY(-2px); filter:brightness(1.08); }
-  .btn-primary:active{ transform: translateY(0px) scale(0.98); }
-
-  .btn-ghost{ transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease; }
-  .btn-ghost:hover{ background: rgba(139,147,172,0.08); border-color: rgba(139,147,172,0.35); transform: translateY(-2px); }
-
-  code.k{ color:#8B5CF6; }
-  code.s{ color:#22D3EE; }
-  code.f{ color:#4F6EF7; }
-
-  a:focus-visible, button:focus-visible{ outline:2px solid #22D3EE; outline-offset:3px; border-radius:4px; }
-
-  .loader-bar{ animation: load-sweep 1.4s ease-in-out infinite; }
-  @keyframes load-sweep{ 0%{ transform:translateX(-100%);} 100%{ transform:translateX(100%);} }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,sans-serif;color:#111;background:#b9b9b9;line-height:1.6}
+a{color:inherit;text-decoration:none}
+svg.i{width:26px;height:26px;fill:currentColor}
+:focus-visible{outline:2px solid #111;outline-offset:3px}
+/* hero */
+.hero{position:relative;min-height:100vh;display:grid;grid-template-columns:1fr 1fr;background:#c4c4c4;overflow:hidden}
+.panel{position:absolute;top:0;bottom:0;right:0;left:41%;background:#000;clip-path:polygon(17% 0,100% 0,100% 100%,0 100%)}
+.panel .mono{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;font:800 clamp(140px,22vw,340px)/.8 Raleway,sans-serif;color:#161616;padding-left:20%}
+.panel img{position:absolute;bottom:0;left:50%;transform:translateX(-45%);height:86%;max-width:80%;object-fit:contain}
+nav{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:34px 8vw 0}
+.logo{font:800 22px Raleway,sans-serif;border:3px solid #111;padding:2px 9px;letter-spacing:.04em}
+.links{display:flex;align-items:center;gap:clamp(18px,3.4vw,52px);color:#fff;font-weight:600;font-size:15px}
+.links .cta{background:#e4e4e4;color:#111;border-radius:999px;padding:11px 22px;font-size:13px;letter-spacing:.02em}
+.intro{position:relative;z-index:3;align-self:center;padding:120px 0 80px 8vw;grid-column:1}
+.intro .hi{font:600 clamp(22px,2.4vw,32px) Raleway,sans-serif}
+.intro h1{font:700 clamp(34px,4.3vw,72px)/1.08 Raleway,sans-serif;margin:28px 0 6px;letter-spacing:-.01em;max-width:37vw}
+.intro .role{font:600 clamp(15px,1.5vw,22px) Raleway,sans-serif;color:#6e6e6e;max-width:37vw}
+.intro .stack{font:600 clamp(12px,1.05vw,15px)/1.6 Raleway,sans-serif;color:#555;margin-top:10px;max-width:37vw;letter-spacing:.02em}
+.soc{display:flex;gap:30px;margin-top:80px}
+.soc a,.tile{display:flex;align-items:center;justify-content:center;width:54px;height:54px;background:#d2d2d2;box-shadow:0 4px 9px rgba(0,0,0,.35);transition:transform .2s}
+.soc a:hover{transform:translateY(-4px)}
+/* sections */
+.sec{padding:96px 8vw;text-align:center;background:radial-gradient(ellipse at 50% 30%,#d4d4d4,#aaa 80%)}
+.sec.dark{background:#161616;color:#eee}
+h2.box{display:inline-block;border:2px solid currentColor;padding:9px 30px;font:700 14px Montserrat,sans-serif;letter-spacing:.34em;text-transform:uppercase;margin-bottom:46px}
+.wrap{max-width:1120px;margin:0 auto}
+.lead{max-width:760px;margin:0 auto 34px;font-size:15px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;text-align:left;max-width:860px;margin:0 auto}
+.cols h3,.grp h3{font:700 12px Montserrat,sans-serif;letter-spacing:.28em;text-transform:uppercase;margin-bottom:12px}
+.cols li{list-style:none;font-size:14px;padding:8px 0;border-bottom:1px solid rgba(0,0,0,.25)}
+.cols li b{display:block;font:700 11px Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.grp{max-width:900px;margin:0 auto 34px;text-align:left}
+.tiles{display:flex;flex-wrap:wrap;gap:14px}
+.tile{width:auto;height:auto;padding:12px 18px;font:600 12px Montserrat,sans-serif;letter-spacing:.04em}
+/* portfolio */
+.tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:-14px 0 36px}
+.tabs button{background:none;border:1px solid #555;color:#ccc;font:600 12px Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:8px 18px;cursor:pointer}
+.tabs button.on,.tabs button:hover{background:#eee;color:#111;border-color:#eee}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:22px;text-align:left}
+.card{background:#232323;border:1px solid #343343;border-color:#363636;padding:24px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);border-color:#9a9a9a;box-shadow:0 18px 34px -16px #000}
+.card h3{font:700 17px/1.3 Raleway,sans-serif;margin-bottom:10px;word-break:break-word}
+.card p{font-size:13px;color:#b5b5b5;margin-bottom:16px}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(86px,1fr));gap:8px;margin-bottom:16px}
+.st div{border:1px solid #3b3b3b;padding:8px;font-size:10px;color:#9a9a9a;line-height:1.3}
+.st b{display:block;font-size:14px;color:#fff;margin-bottom:2px}
+.tg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.tg span{font-size:10px;border:1px solid #444;padding:3px 9px;border-radius:999px;color:#bbb}
+.ft{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#999;gap:10px;flex-wrap:wrap}
+.ft a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.ft .l{display:flex;gap:12px}
+/* credentials */
+.cert{display:flex;justify-content:space-between;align-items:center;gap:20px;text-align:left;max-width:860px;margin:0 auto;padding:16px 0;border-bottom:1px solid rgba(0,0,0,.3)}
+.cert small{display:block;font:600 10px Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#444}
+.cert b{font:700 16px Raleway,sans-serif}
+.cert a{font:700 11px Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;border:1.5px solid #111;padding:8px 14px;white-space:nowrap}
+.cert a:hover,.btn:hover{background:#111;color:#eee}
+/* contact */
+form{max-width:560px;margin:0 auto;display:grid;gap:22px;text-align:left}
+input,textarea{width:100%;background:none;border:0;border-bottom:2px solid #111;padding:10px 2px;font:500 14px Montserrat,sans-serif;color:#111}
+textarea{height:110px;resize:vertical}
+::placeholder{color:#444}
+.btn{justify-self:center;border:2px solid #111;background:none;padding:10px 38px;font:700 12px Montserrat,sans-serif;letter-spacing:.3em;text-transform:uppercase;cursor:pointer}
+footer{background:#222;color:#ddd;text-align:center;padding:42px 8vw;font-size:12px}
+footer .soc{justify-content:center;margin:0 0 22px;gap:18px}
+footer .soc a{background:none;box-shadow:none;border:1.5px solid #888;width:44px;height:44px;color:#ddd}
+@media(max-width:800px){
+ .hero{grid-template-columns:1fr;grid-template-rows:auto 60vh}
+ .panel{position:relative;grid-row:2;left:0;clip-path:none;min-height:60vh}
+ nav{position:relative;background:#000;padding:18px 5vw;color:#fff}
+ .logo{border-color:#fff}
+ .links{gap:14px;font-size:12px;flex-wrap:wrap;justify-content:flex-end}.links a:not(.cta){display:none}
+ .intro{padding:60px 8vw}.intro h1,.intro .role,.intro .stack{max-width:none}.intro h1{font-size:clamp(34px,10vw,56px)}.intro .stack{font-size:13px}.soc{margin-top:44px}
+ .cols{grid-template-columns:1fr}
+ .cert{flex-direction:column;align-items:flex-start}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="m" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 5.2 18.5l-1-1.7A8 8 0 1 1 20 12v1.2c0 1-.8 1.8-1.8 1.8s-1.7-.8-1.7-1.8V12a4.5 4.5 0 1 0-1.3 3.2 3.6 3.6 0 0 0 3 1.6c2 0 3.8-1.6 3.8-3.6V12A10 10 0 0 0 12 2Zm0 12.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></symbol>
+<symbol id="g" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.86 10.95.57.1.78-.25.78-.55 0-.27-.01-1.15-.02-2.09-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.08.78 2.17 0 1.56-.01 2.82-.01 3.2 0 .31.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></symbol>
+<symbol id="l" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></symbol>
+</defs></svg>
 
-<body class="bg-base text-ink font-body antialiased selection:bg-primary/40 selection:text-white">
-
-<div id="preloader" class="fixed inset-0 z-[100] bg-base flex items-center justify-center transition-opacity duration-700">
-  <div class="text-center">
-    <div class="font-mono text-cyan text-sm tracking-widest mb-3">INITIALIZING<span class="caret"></span></div>
-    <div class="w-56 h-1 bg-elevated rounded-full overflow-hidden relative">
-      <div class="loader-bar absolute inset-y-0 w-1/2 bg-gradient-to-r from-primary via-violet to-cyan rounded-full"></div>
-    </div>
-  </div>
-</div>
-
-<div id="scroll-progress"></div>
-
-<div class="glow-orb w-[520px] h-[520px] bg-primary/25 -top-40 -left-40"></div>
-<div class="glow-orb w-[480px] h-[480px] bg-violet/20 top-72 -right-32"></div>
-<div class="glow-orb w-[420px] h-[420px] bg-cyan/10 bottom-0 left-1/3"></div>
-
-<header class="fixed top-0 inset-x-0 z-50">
-  <nav class="glass mx-auto mt-3 max-w-6xl rounded-2xl px-5 sm:px-7 py-3.5 flex items-center justify-between">
-    <a href="#top" class="font-display font-semibold text-lg tracking-tight flex items-center gap-2">
-      <span class="text-cyan font-mono text-sm">&gt;</span> Rajay<span class="text-gradient">.jain</span>
-    </a>
-    <div class="hidden md:flex items-center gap-6 lg:gap-8 font-mono text-[13px] text-muted">
-      <a href="#about" class="nav-link hover:text-ink">01_about</a>
-      <a href="#skills" class="nav-link hover:text-ink">02_skills</a>
-      <a href="#projects" class="nav-link hover:text-ink">03_projects</a>
-      <a href="#journey" class="nav-link hover:text-ink">04_journey</a>
-      <a href="#certifications" class="nav-link hover:text-ink">05_certifications</a>
-      <a href="#contact" class="nav-link hover:text-ink">06_contact</a>
-    </div>
-    <div class="hidden sm:flex items-center gap-3">
-      <a href="https://www.linkedin.com/in/rajay-ajay-jain-a3abb4168/" target="_blank" rel="noopener noreferrer"
-         class="btn-ghost flex items-center gap-2 text-sm border border-border rounded-lg px-3.5 py-1.5">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
-        LinkedIn
-      </a>
-      <a href="https://github.com/RajayJain" target="_blank" rel="noopener noreferrer"
-         class="btn-ghost flex items-center gap-2 text-sm border border-border rounded-lg px-3.5 py-1.5">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.86 10.95.57.1.78-.25.78-.55 0-.27-.01-1.15-.02-2.09-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.08.78 2.17 0 1.56-.01 2.82-.01 3.2 0 .31.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
-        GitHub
-      </a>
-    </div>
-    <button id="menu-btn" class="md:hidden text-ink" aria-label="Toggle navigation menu" aria-controls="mobile-menu" aria-expanded="false">
-      <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-    </button>
+<header class="hero" id="top">
+  <div class="panel"><div class="mono" aria-hidden="true">RJ</div><img src="rajay.png" alt="Rajay Ajay Jain" onerror="this.remove()"></div>
+  <nav>
+    <a href="#top" class="logo" aria-label="Home">RJ</a>
+    <div class="links"><a href="#about">About me</a><a href="#skills">Skills</a><a href="#portfolio">Portfolio</a><a href="#contact" class="cta">CONTACT ME</a></div>
   </nav>
-  <div id="mobile-menu" class="hidden md:hidden mx-3 mt-2 glass rounded-2xl px-5 py-4 font-mono text-sm text-muted space-y-3">
-    <a href="#about" class="block hover:text-ink">01_about</a>
-    <a href="#skills" class="block hover:text-ink">02_skills</a>
-    <a href="#projects" class="block hover:text-ink">03_projects</a>
-    <a href="#journey" class="block hover:text-ink">04_journey</a>
-    <a href="#certifications" class="block hover:text-ink">05_certifications</a>
-    <a href="#contact" class="block hover:text-ink">06_contact</a>
-    <div class="pt-2 mt-2 border-t border-border/60 space-y-3">
-      <a href="https://www.linkedin.com/in/rajay-ajay-jain-a3abb4168/" target="_blank" rel="noopener noreferrer" class="block text-cyan">→ linkedin.com/in/rajay-ajay-jain</a>
-      <a href="https://github.com/RajayJain" target="_blank" rel="noopener noreferrer" class="block text-cyan">→ github.com/RajayJain</a>
+  <div class="intro">
+    <p class="hi">Hi folks, I am</p>
+    <h1>Rajay Ajay Jain</h1>
+    <p class="role">Data Analyst / SQL · Python · Power BI · Tableau · Excel</p>
+    <p class="stack">Databricks · Snowflake · Lakehouse · ETL/ELT · PySpark · Spark SQL</p>
+    <div class="soc">
+      <a href="https://github.com/RajayJain" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="i"><use href="#g"/></svg></a>
+      <a href="https://www.linkedin.com/in/rajay-ajay-jain-a3abb4168/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="i"><use href="#l"/></svg></a>
     </div>
   </div>
 </header>
 
 <main>
-
-<section id="top" class="relative pt-40 pb-24 px-5 sm:px-8 overflow-hidden">
-  <div class="grid-backdrop absolute inset-0 -z-10 h-[700px]"></div>
-
-  <div id="hero-seq" class="max-w-6xl mx-auto grid lg:grid-cols-[1.1fr_0.9fr] gap-14 items-center">
-
-    <div>
-      <div class="hs hs-1 inline-flex items-center gap-2 font-mono text-xs text-cyan border border-cyan/30 bg-cyan/5 rounded-full px-3 py-1 mb-6">
-        <span class="w-1.5 h-1.5 rounded-full bg-cyan animate-pulse"></span> open to data analyst roles
-      </div>
-
-      <h1 class="hero-lines font-display font-semibold text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.15] tracking-tight">
-        <span class="hero-line"><span class="hero-line-inner">Raw data in.</span></span>
-        <span class="hero-line"><span class="hero-line-inner">Sharp questions.</span></span>
-        <span class="hero-line"><span class="hero-line-inner"><span class="text-gradient-animated">Decisions</span> out.</span></span>
-      </h1>
-
-      <p class="hs hs-3 mt-6 text-muted text-lg max-w-xl leading-relaxed">
-        I'm Rajay Ajay Jain — Data Analyst. I build the pipeline, write the query, and shape the story.
-        The work isn't done until someone makes a better call because of it.
-      </p>
-
-      <div class="hs hs-4 mt-9 flex flex-wrap items-center gap-4">
-        <a href="#projects" class="btn-primary bg-gradient-to-r from-primary to-violet text-white font-medium px-6 py-3 rounded-xl shadow-glow text-sm">
-          View Projects
-        </a>
-        <a href="https://github.com/RajayJain" target="_blank" rel="noopener noreferrer"
-           class="btn-ghost border border-border rounded-xl px-6 py-3 text-sm font-medium flex items-center gap-2">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.86 10.95.57.1.78-.25.78-.55 0-.27-.01-1.15-.02-2.09-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.08.78 2.17 0 1.56-.01 2.82-.01 3.2 0 .31.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
-          GitHub Profile
-        </a>
-      </div>
-
-      <div class="hs hs-5 mt-12 grid grid-cols-3 max-w-md gap-6 font-mono">
-        <div><div class="text-2xl font-semibold text-ink">15+</div><div class="text-xs text-muted mt-1">tools &amp; libraries</div></div>
-        <div><div class="text-2xl font-semibold text-ink">SQL</div><div class="text-xs text-muted mt-1">first language</div></div>
-        <div><div class="text-2xl font-semibold text-ink">ETL</div><div class="text-xs text-muted mt-1">to insight</div></div>
-      </div>
-    </div>
-
-    <div class="hs hs-console">
-      <div class="glass rounded-2xl overflow-hidden shadow-2xl">
-        <div class="flex items-center gap-2 px-4 py-3 border-b border-border/70 bg-white/[0.02]">
-          <span class="dot bg-[#FF5F56]"></span><span class="dot bg-[#FFBD2E]"></span><span class="dot bg-[#27C93F]"></span>
-          <span class="ml-3 font-mono text-xs text-muted">console — analyst_profile.sql</span>
-        </div>
-        <div class="p-5 sm:p-6 font-mono text-[13px] sm:text-sm leading-relaxed min-h-[280px]">
-<pre class="whitespace-pre-wrap"><code class="k">SELECT</code> role, focus, stack
-<code class="k">FROM</code> analysts
-<code class="k">WHERE</code> name = <code class="s">'Rajay Ajay Jain'</code>;
-
-<span id="typed-output" class="text-ink"></span><span class="caret"></span>
-</code></pre>
-        </div>
-      </div>
-    </div>
+<section class="sec" id="about"><div class="wrap">
+  <h2 class="box">About me</h2>
+  <p class="lead">I'm an aspiring Data Analyst based in Goa, India. The hardest part of analytics isn't the query — it's making sure the right person trusts the answer enough to act on it. I spend my time in that gap: cleaning inconsistent data, modelling it so it holds up under scrutiny, and shaping the output into something a non-technical stakeholder can read in under a minute.</p>
+  <p class="lead">My toolkit runs from SQL, PySpark and Python for the heavy lifting, through Power BI and Tableau for the story, into ETL/ELT pipelines on Databricks and Snowflake. I build lakehouse-style medallion layers (Bronze, Silver, Gold) and star-schema models that keep the analysis reproducible. A dashboard nobody opens, or a business question left unanswered, is a failed project, no matter how clean the schema or how polished the dashboard.</p>
+  <div class="cols">
+    <div><h3>Approach</h3><ul><li><b>Problem-first</b>Start from the decision, then the data.</li><li><b>Storytelling</b>Charts that read correctly in ten seconds.</li><li><b>Reliability</b>Pipelines and validation, not one-off answers.</li></ul></div>
+    <div><h3>Learning path</h3><ul><li><b>Extract</b>SQL and Excel as first languages.</li><li><b>Transform</b>Python for cleaning and analysis.</li><li><b>Load</b>Power BI dashboards and data modeling.</li><li><b>Orchestrate</b>ETL/ELT, star schemas and lakehouse pipelines on Databricks and Snowflake.</li></ul></div>
   </div>
-</section>
+</div></section>
 
-<section id="about" class="relative py-24 px-5 sm:px-8 border-t border-border/60">
-  <div class="max-w-6xl mx-auto grid lg:grid-cols-[0.4fr_0.6fr] gap-12">
-    <div class="reveal">
-      <span class="font-mono text-xs text-cyan">01 / about</span>
-      <h2 class="font-display font-semibold text-3xl sm:text-4xl mt-3 leading-tight">The person behind the pipeline.</h2>
+<section class="sec" id="skills"><div class="wrap">
+  <h2 class="box">Skills</h2>
+  <div class="grp"><h3>Core</h3><div class="tiles" id="s1"></div></div>
+  <div class="grp"><h3>Tools &amp; libraries</h3><div class="tiles" id="s2"></div></div>
+  <div class="grp"><h3>Modeling &amp; practices</h3><div class="tiles" id="s3"></div></div>
+  <div class="grp"><h3>AI &amp; machine learning</h3><div class="tiles" id="s4"></div></div>
+</div></section>
+
+<section class="sec dark" id="portfolio"><div class="wrap">
+  <h2 class="box">Portfolio</h2>
+  <div class="tabs" id="tabs"></div>
+  <div class="grid" id="grid"></div>
+  <p style="margin-top:34px"><a href="https://github.com/RajayJain?tab=repositories" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-size:13px">view all repositories →</a></p>
+</div></section>
+
+<section class="sec" id="credentials"><div class="wrap">
+  <h2 class="box">Credentials</h2>
+  <div id="certs"></div>
+  <p style="margin-top:28px"><a href="https://github.com/RajayJain/Assets" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-size:13px">full certificate archive →</a></p>
+</div></section>
+
+<section class="sec" id="contact"><div class="wrap">
+  <h2 class="box">Contact</h2>
+  <p class="lead">Open to data analyst roles and collaborations. Write your message, then send it with Gmail or your email app.</p>
+  <form id="cf">
+    <input name="name" placeholder="Name" aria-label="Name" required>
+    <input name="email" type="email" placeholder="Email" aria-label="Email" required>
+    <textarea name="message" placeholder="Message" aria-label="Message" required></textarea>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+      <button class="btn" type="submit">Send via Gmail</button>
     </div>
-    <div class="reveal space-y-5 text-muted text-[15px] leading-relaxed" style="transition-delay:100ms">
-      <p>
-        I'm an entry-level Data Analyst based in Goa, India who believes the hardest part of analytics isn't the query — it's making sure
-        the right person trusts the answer enough to act on it. I spend my time in that gap: cleaning
-        inconsistent data, modelling it so it holds up under scrutiny, and shaping the output into
-        something a non-technical stakeholder can read in under a minute.
-      </p>
-      <p>
-        My toolkit runs from <span class="text-ink">SQL and Python</span> for the heavy lifting, through
-        <span class="text-ink"> Power BI or Tableau</span> for the story, and into
-        <span class="text-ink"> ETL pipelines and star-schema models</span> that keep the analysis reproducible.
-        I care about data storytelling as much as data engineering — a dashboard nobody opens is a
-        failed project, no matter how clean the schema underneath it is.
-      </p>
-      <div class="flex flex-wrap gap-3 pt-2">
-        <span class="font-mono text-xs border border-border rounded-full px-3 py-1.5 text-muted">problem-first thinking</span>
-        <span class="font-mono text-xs border border-border rounded-full px-3 py-1.5 text-muted">clear data storytelling</span>
-        <span class="font-mono text-xs border border-border rounded-full px-3 py-1.5 text-muted">pipeline reliability</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="skills" class="relative py-24 px-5 sm:px-8 border-t border-border/60">
-  <div class="max-w-6xl mx-auto">
-    <div class="reveal mb-14">
-      <span class="font-mono text-xs text-cyan">02 / skills</span>
-      <h2 class="font-display font-semibold text-3xl sm:text-4xl mt-3">Query results: capabilities.</h2>
-      <p class="text-muted mt-3 max-w-lg">Core languages run deep; the tooling around them runs wide.</p>
-    </div>
-
-    <div class="grid lg:grid-cols-3 gap-6">
-      <div class="reveal glass rounded-2xl p-6">
-        <h3 class="font-mono text-xs text-cyan mb-5 tracking-widest">CORE</h3>
-        <div class="space-y-5" id="core-skills"></div>
-      </div>
-      <div class="reveal glass rounded-2xl p-6" style="transition-delay:100ms">
-        <h3 class="font-mono text-xs text-violet mb-5 tracking-widest">TOOLS &amp; LIBRARIES</h3>
-        <div class="flex flex-wrap gap-2.5" id="tool-skills"></div>
-      </div>
-      <div class="reveal glass rounded-2xl p-6" style="transition-delay:200ms">
-        <h3 class="font-mono text-xs text-primary mb-5 tracking-widest">MODELING &amp; PRACTICES</h3>
-        <div class="flex flex-wrap gap-2.5" id="cloud-skills"></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="projects" class="relative py-24 px-5 sm:px-8 border-t border-border/60">
-  <div class="max-w-6xl mx-auto">
-    <div class="reveal mb-14 flex flex-wrap items-end justify-between gap-4">
-      <div>
-        <span class="font-mono text-xs text-cyan">03 / projects</span>
-        <h2 class="font-display font-semibold text-3xl sm:text-4xl mt-3">Real projects, real metrics.</h2>
-        <p class="text-muted mt-3 max-w-lg">Selected projects from <span class="font-mono text-ink">github.com/RajayJain</span>, with headline numbers pulled straight from each README.</p>
-      </div>
-      <a href="https://github.com/RajayJain?tab=repositories" target="_blank" rel="noopener noreferrer"
-         class="btn-ghost font-mono text-xs border border-border rounded-lg px-4 py-2 whitespace-nowrap">view all repos →</a>
-    </div>
-
-    <div id="projects-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-      <div class="skeleton glass rounded-2xl p-6 h-56 animate-pulse"></div>
-      <div class="skeleton glass rounded-2xl p-6 h-56 animate-pulse"></div>
-      <div class="skeleton glass rounded-2xl p-6 h-56 animate-pulse"></div>
-    </div>
-  </div>
-</section>
-
-<section id="journey" class="relative py-24 px-5 sm:px-8 border-t border-border/60">
-  <div class="max-w-6xl mx-auto">
-    <div class="reveal mb-16">
-      <span class="font-mono text-xs text-cyan">04 / journey</span>
-      <h2 class="font-display font-semibold text-3xl sm:text-4xl mt-3">Learning, pipelined.</h2>
-      <p class="text-muted mt-3 max-w-lg">Each stage extracts a new skill, transforms it into practice, and loads it into real work.</p>
-    </div>
-
-    <div class="relative pl-8 sm:pl-10">
-      <div class="absolute left-[7px] sm:left-[9px] top-2 bottom-2 w-px bg-gradient-to-b from-primary via-violet to-cyan/40"></div>
-
-      <div class="space-y-12">
-        <div class="reveal relative">
-          <span class="pulse-dot absolute -left-8 sm:-left-10 top-1.5 w-3.5 h-3.5 rounded-full bg-primary"></span>
-          <div class="font-mono text-xs text-cyan mb-1">EXTRACT · foundations</div>
-          <h3 class="font-display font-semibold text-xl">SQL &amp; Excel as first languages</h3>
-          <p class="text-muted mt-2 text-[15px] leading-relaxed max-w-2xl">Started with spreadsheets and relational queries — learning to ask questions data could actually answer, and to distrust numbers without a clear source.</p>
-        </div>
-
-        <div class="reveal relative" style="transition-delay:80ms">
-          <span class="pulse-dot absolute -left-8 sm:-left-10 top-1.5 w-3.5 h-3.5 rounded-full bg-violet"></span>
-          <div class="font-mono text-xs text-cyan mb-1">TRANSFORM · analysis</div>
-          <h3 class="font-display font-semibold text-xl">Python for real analysis</h3>
-          <p class="text-muted mt-2 text-[15px] leading-relaxed max-w-2xl">Moved into Pandas, NumPy and Matplotlib/Seaborn to clean messier datasets, automate repetitive reporting, and explore data before committing to a conclusion.</p>
-        </div>
-
-        <div class="reveal relative" style="transition-delay:160ms">
-          <span class="pulse-dot absolute -left-8 sm:-left-10 top-1.5 w-3.5 h-3.5 rounded-full bg-cyan"></span>
-          <div class="font-mono text-xs text-cyan mb-1">LOAD · storytelling</div>
-          <h3 class="font-display font-semibold text-xl">Power BI &amp; dashboarding</h3>
-          <p class="text-muted mt-2 text-[15px] leading-relaxed max-w-2xl">Learned that a chart is a claim — built dashboards designed to be read correctly in ten seconds by someone who has never seen the underlying table.</p>
-        </div>
-
-        <div class="reveal relative" style="transition-delay:240ms">
-          <span class="pulse-dot absolute -left-8 sm:-left-10 top-1.5 w-3.5 h-3.5 rounded-full bg-primary"></span>
-          <div class="font-mono text-xs text-cyan mb-1">ORCHESTRATE · pipelines</div>
-          <h3 class="font-display font-semibold text-xl">ETL, modeling &amp; validation</h3>
-          <p class="text-muted mt-2 text-[15px] leading-relaxed max-w-2xl">Building Python/SQL ETL pipelines, star-schema models and validation checks — the layer that keeps analysis reproducible, not just correct once.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="certifications" class="relative py-24 px-5 sm:px-8 border-t border-border/60">
-  <div class="max-w-6xl mx-auto">
-    <div class="reveal mb-8">
-      <span class="font-mono text-xs text-cyan">05 / validation</span>
-      <h2 class="font-display font-semibold text-3xl sm:text-4xl mt-3">Verified credentials.</h2>
-      <p class="text-muted mt-3 max-w-lg">Rigorous coursework, end-to-end processing, and continuous upskilling.</p>
-    </div>
-
-    <div class="reveal mb-10">
-      <a href="https://github.com/RajayJain/Assets" target="_blank" rel="noopener noreferrer"
-         class="lift-card glass rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
-        <div class="flex items-center gap-4">
-          <div class="shrink-0 w-11 h-11 rounded-xl bg-cyan/10 border border-cyan/30 flex items-center justify-center">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-cyan"><path d="M4 4h11l5 5v11a0 0 0 0 1 0 0H4z"/><path d="M15 4v5h5"/><path d="M8 13h8M8 17h5"/></svg>
-          </div>
-          <div>
-            <div class="font-mono text-[10px] text-cyan tracking-widest mb-1">FULL ARCHIVE</div>
-            <h3 class="font-display font-semibold text-lg leading-snug">All certificates — github.com/RajayJain/Assets</h3>
-            <p class="text-muted text-sm mt-1">Verified certificates covering SQL, Python, Power BI, ETL, Excel and data modeling.</p>
-          </div>
-        </div>
-        <span class="shrink-0 font-mono text-xs text-cyan border border-border rounded-xl px-4 py-2.5 whitespace-nowrap inline-flex items-center gap-2 group-hover:border-cyan/50 transition-colors">
-          browse all →
-        </span>
-      </a>
-    </div>
-
-    <div id="certs-grid" class="space-y-5"></div>
-  </div>
-</section>
-
-<section id="contact" class="relative py-28 px-5 sm:px-8 border-t border-border/60">
-  <div class="max-w-4xl mx-auto text-center reveal">
-    <span class="font-mono text-xs text-cyan">06 / contact</span>
-    <h2 class="font-display font-semibold text-3xl sm:text-5xl mt-4 leading-tight">
-      Let's turn your data<br/> into a decision.
-    </h2>
-    <p class="text-muted mt-5 max-w-xl mx-auto">Open to data analyst roles and collaborations. Reach out through any channel below.</p>
-
-    <div class="mt-10 flex flex-wrap justify-center gap-4">
-      <a href="mailto:jainrajay2001@gmail.com" class="btn-primary bg-gradient-to-r from-primary to-violet text-white font-medium px-6 py-3 rounded-xl shadow-glow text-sm flex items-center gap-2">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6 12 13 2 6"/><path d="M2 6h20v12H2z"/></svg>
-        jainrajay2001@gmail.com
-      </a>
-      <a href="https://www.linkedin.com/in/rajay-ajay-jain-a3abb4168/" target="_blank" rel="noopener noreferrer" class="btn-ghost border border-border rounded-xl px-6 py-3 text-sm font-medium flex items-center gap-2">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
-        LinkedIn
-      </a>
-      <a href="https://github.com/RajayJain" target="_blank" rel="noopener noreferrer" class="btn-ghost border border-border rounded-xl px-6 py-3 text-sm font-medium flex items-center gap-2">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.86 10.95.57.1.78-.25.78-.55 0-.27-.01-1.15-.02-2.09-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.08.78 2.17 0 1.56-.01 2.82-.01 3.2 0 .31.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
-        GitHub
-      </a>
-    </div>
-  </div>
-</section>
-
+    <p style="text-align:center;font-size:12px">Or write directly to <a href="mailto:jainrajay2001@gmail.com" style="text-decoration:underline">jainrajay2001@gmail.com</a></p>
+  </form>
+</div></section>
 </main>
 
-<footer class="border-t border-border/60 py-8 px-5 sm:px-8">
-  <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 font-mono text-xs text-muted">
-    <span>© 2026 Rajay Ajay Jain — built with intent, not a template.</span>
-    <span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-cyan"></span> status: open to work</span>
+<footer>
+  <div class="soc">
+    <a href="https://github.com/RajayJain" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="i"><use href="#g"/></svg></a>
+    <a href="https://www.linkedin.com/in/rajay-ajay-jain-a3abb4168/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="i"><use href="#l"/></svg></a>
   </div>
+  © 2026 Rajay Ajay Jain
 </footer>
 
 <script>
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const U="RajayJain",$=id=>document.getElementById(id);
+const chips=(id,a)=>{$(id).innerHTML=a.map(x=>`<span class="tile">${x}</span>`).join("")};
+chips("s1",["SQL","PL/SQL","Spark SQL","Python","PySpark","Excel","Power BI","Tableau"]);
+chips("s4",["Generative AI","Prompt Engineering","Responsible AI","LLM-assisted Analysis","XGBoost","Random Forest","scikit-learn","Model Evaluation"]);
+chips("s2",["Databricks","Snowflake","Delta Lake","Unity Catalog","Spark Declarative Pipelines","Lakeflow Jobs","MS SQL Server","Pandas","NumPy","Matplotlib","Seaborn","Plotly","SciPy","SQLAlchemy","Streamlit","PostgreSQL","MySQL","SQLite","Data Cleaning","Data Visualization","Git & GitHub"]);
+chips("s3",["ETL / ELT Pipelines","Auto CDC","Medallion Architecture","Data Lakehouse","Data Warehousing","Star Schema","Data Modeling","Data Validation","KPI Development","Dashboard Design"]);
 
-/* ============ Hero typing effect ============ */
-const typedOutputEl = document.getElementById('typed-output');
-const heroLine = "'Data Analyst' | 'storytelling + SQL + Visualizations' | ['Python','Power BI','Advanced Excel','Tableau']";
-let ti = 0;
-function typeHero(){
-  if (ti <= heroLine.length){
-    typedOutputEl.textContent = heroLine.slice(0, ti);
-    ti++;
-    setTimeout(typeHero, 28);
-  }
-}
-
-window.addEventListener('load', () => {
-  const pre = document.getElementById('preloader');
-  const reveal = () => {
-    pre.remove();
-    const heroSeq = document.getElementById('hero-seq');
-    if (heroSeq) heroSeq.classList.add('in');
-
-    if (reduceMotion){
-      typedOutputEl.textContent = heroLine;
-    } else {
-      setTimeout(typeHero, 900);
-    }
-  };
-  setTimeout(() => {
-    pre.style.opacity = '0';
-    setTimeout(reveal, 700);
-  }, 500);
-});
-
-/* ============ Mobile menu ============ */
-const menuBtn = document.getElementById('menu-btn');
-const mobileMenu = document.getElementById('mobile-menu');
-const syncMenuState = () => {
-  menuBtn.setAttribute('aria-expanded', String(!mobileMenu.classList.contains('hidden')));
-};
-menuBtn.addEventListener('click', () => {
-  mobileMenu.classList.toggle('hidden');
-  syncMenuState();
-});
-mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-  mobileMenu.classList.add('hidden');
-  syncMenuState();
-}));
-
-/* ============ Scroll progress bar ============ */
-const progressBar = document.getElementById('scroll-progress');
-let progressTicking = false;
-function updateProgress(){
-  const h = document.documentElement;
-  const max = h.scrollHeight - h.clientHeight;
-  progressBar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
-  progressTicking = false;
-}
-window.addEventListener('scroll', () => {
-  if (!progressTicking){
-    progressTicking = true;
-    requestAnimationFrame(updateProgress);
-  }
-}, { passive: true });
-updateProgress();
-
-/* ============ Reveal on scroll ============ */
-const revealEls = document.querySelectorAll('.reveal');
-const io = new IntersectionObserver((entries) => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-}, { threshold: 0.15 });
-revealEls.forEach(el => io.observe(el));
-
-/* ============ Skills data ============ */
-const coreSkills = [
-  { name: 'SQL', level: 92 },
-  { name: 'Python', level: 88 },
-  { name: 'Excel', level: 90 },
-  { name: 'Power BI', level: 85 },
+const P=[
+{n:"Transportation-Medallion-Pipeline",d:"End-to-end cab trip analytics on a Databricks lakehouse — raw GoodCabs data streams through a Bronze → Silver → Gold medallion architecture on Delta Lake and Unity Catalog, with Spark Declarative Pipelines, data-quality expectations and Auto CDC, orchestrated by a continuous Lakeflow Job.",l:"Python",t:["Databricks","Lakehouse","Delta Lake","Auto CDC","SQL"],s:[["3","Medallion layers"],["10","City views"],["SCD 1","Trip upserts"]]},
+{n:"Criteo-Marketing-ROI-Attribution-Overview",d:"Multi-touch marketing attribution — SQL stitches ad impressions and conversions into validated customer journeys, Python tests channel lift with confidence intervals, and Power BI compares six attribution models.",l:"SQL",t:["SQL","PostgreSQL","Python","Power BI"],s:[["8,571","Conversion journeys stitched"],["6","Channels analyzed"],["39.5%","Credit held by top 2 channels"]]},
+{n:"lendscope-dashboard",d:"Deployed Streamlit/Plotly loan and card analytics app on synthetic data, with 9 cascading filters and an XGBoost default scorer that bands applicants as Approve, Review or Decline.",l:"Python",demo:"https://lendscope-dashboard.streamlit.app/",t:["Python","Streamlit","Plotly","XGBoost"],s:[["15K","Synthetic customers"],["25K","Loans"],["75K","Card transactions"]]},
+{n:"End-to-End-Logistics-Analytics-Samsung-Data-Model",d:"Star-schema Power BI model (5 dimension and 5 fact tables) with DAX that tracks revenue, margin and perfect-order rate, and exposes carrier delays and supplier lead times.",l:"Power BI",t:["Power BI","DAX","Star Schema","Power Query"],s:[["$186.9M","Gross revenue"],["27.4%","Profit margin"],["75%","Perfect-order rate"]]},
+{n:"Predictive-Sales-Data-Intelligence",d:"End-to-end Walmart sales analysis — Python cleans and ships the data, SQL answers 9 business questions with window functions and CTEs.",l:"Jupyter Notebook",st:1,t:["Python","SQL","PostgreSQL","ETL"],s:[["9,969","Clean rows shipped"],["9","Business questions solved"],["51","Duplicate rows removed"]]},
+{n:"Customer_Shopping_Analysis",d:"Retail behavior analysis across 3,900 purchase records — customer segmentation, subscription impact and product performance, reported in Power BI.",l:"Jupyter Notebook",st:1,t:["Python","PostgreSQL","Power BI","EDA"],s:[["3.9K","Purchase records analyzed"],["$59.76","Avg. purchase amount"],["3.75 / 5","Avg. satisfaction rating"]]},
+{n:"Market-Intelligence-Architecture",d:"A SQL deep-dive into the data analyst job market — top-paying roles, in-demand skills, and where high demand meets high salary.",l:"SQL",st:1,fk:1,t:["SQL","PostgreSQL","Job Market"],s:[["7,291","SQL postings"],["4,611","Excel postings"],["4,330","Python postings"]]},
+{n:"Netflix",d:"Netflix catalog analysis in PostgreSQL — 15 business questions across 8,807 titles: content mix, ratings, genres, countries and directors.",l:"SQL",st:2,t:["SQL","PostgreSQL","CTEs"],s:[["8,807","Titles"],["69.6%","Movies"],["30.4%","TV Shows"]]},
+{n:"Credit-Risk-and-Portfolio-Analysis",d:"A bank loan portfolio, evaluated for repayment health, borrower risk and profitability across 38,576 applications — Python EDA plus a Power BI dashboard.",l:"Jupyter Notebook",st:1,t:["Python","Power BI","Risk Analysis"],s:[["38,576","Applications"],["86.18%","Good loans"],["13.82%","Bad loans"]]},
+{n:"Global-Salary-Market-Analysis",d:"A hands-on Power BI learning journey — Power Query cleaning, star-schema data modeling and DAX measures behind two full analytics dashboards.",l:"Power Query",st:1,t:["Power BI","DAX","Star Schema","Power Query"],s:[["2","Dashboards built"],["Star schema","Modeling approach"]]},
+{n:"Vendor-Performance-Inventory-Analysis-",d:"End-to-end ETL pipeline analyzing vendor performance, inventory lifecycles, and sales profitability — 10,692 rows across 18 columns, ingested into SQLite and surfaced through a Power BI dashboard.",l:"Jupyter Notebook",st:1,t:["Python","SQLite","Power BI","ETL"],s:[["$441.41M","Total sales"],["$134.07M","Gross profit"],["38.72%","Profit margin"]]},
+{n:"Electric-Vehicle-Population-Analytics",d:"Interactive Tableau analysis of 150,482 EV registrations — BEV/PHEV mix, range, leading makes, geography and CAFV eligibility across model years 1997–2024.",l:"Tableau",st:1,t:["Tableau","EDA","Dashboard"],s:[["150,482","EVs analyzed"],["77.62%","BEV mix"],["67.88 mi","Avg. electric range"]]},
+{n:"Supply-Chain-Performance-Intelligence",d:"End-to-end analysis of 172,765 e-commerce orders — Python profiling and a Random Forest baseline identify late-delivery drivers, reported through Power BI.",l:"Jupyter Notebook",st:1,t:["Python","Power BI","scikit-learn","ETL"],s:[["172,765","Orders analyzed"],["54.71%","Late-delivery rate"],["$35.21M","Total sales"]]}
 ];
-const toolSkills = ['Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'Plotly', 'SciPy', 'SQLAlchemy', 'scikit-learn', 'Streamlit', 'Tableau', 'PostgreSQL', 'MySQL', 'SQLite', 'Data Cleaning', 'Data Visualization', 'Git & GitHub'];
-const cloudSkills = ['ETL Pipelines', 'Star Schema', 'Data Modeling', 'Data Validation', 'KPI Development', 'Dashboard Design'];
+const CAT={All:/./,SQL:/SQL/,Python:/Python|Jupyter/,BI:/Power BI|Tableau/,Pipelines:/ETL|ELT|Databricks|Lakehouse|Snowflake|Spark|Pipeline/};
+const key=p=>p.t.join(" ")+" "+p.l+" "+p.n;
+function show(c){
+  document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.textContent===c));
+  $("grid").innerHTML=P.filter(p=>CAT[c].test(key(p))).map(p=>`
+  <article class="card" data-repo="${p.n}"><div>
+    <h3>${p.n}</h3><p>${p.d}</p>
+    <div class="st">${p.s.map(x=>`<div><b>${x[0]}</b>${x[1]}</div>`).join("")}</div>
+    <div class="tg">${p.t.map(x=>`<span>${x}</span>`).join("")}</div></div>
+    <div class="ft"><span class="l"><span>${p.l}</span><span>★ <span data-s>${p.st||0}</span></span><span>⑂ <span data-f>${p.fk||0}</span></span></span>
+    <span class="l">${p.demo?`<a href="${p.demo}" target="_blank" rel="noopener noreferrer">live demo ↗</a>`:""}<a href="https://github.com/${U}/${p.n}" target="_blank" rel="noopener noreferrer">view repo →</a></span></div>
+  </article>`).join("");
+  sync();
+}
+$("tabs").innerHTML=Object.keys(CAT).map(c=>`<button type="button">${c}</button>`).join("");
+$("tabs").addEventListener("click",e=>{if(e.target.tagName==="BUTTON")show(e.target.textContent)});
+let live=null;
+async function sync(){
+  try{
+    if(!live){const r=await fetch(`https://api.github.com/users/${U}/repos?per_page=100`);if(!r.ok)return;live=new Map((await r.json()).map(x=>[x.name.toLowerCase(),x]))}
+    document.querySelectorAll("[data-repo]").forEach(c=>{const m=live.get(c.dataset.repo.toLowerCase());if(!m)return;
+      c.querySelector("[data-s]").textContent=m.stargazers_count;c.querySelector("[data-f]").textContent=m.forks_count});
+  }catch(e){}
+}
+show("All");
 
-const coreWrap = document.getElementById('core-skills');
-coreSkills.forEach((s, i) => {
-  const row = document.createElement('div');
-  row.innerHTML = `
-    <div class="flex justify-between font-mono text-xs mb-1.5">
-      <span class="text-ink">${s.name}</span><span class="text-muted">${s.level}%</span>
-    </div>
-    <div class="h-1.5 rounded-full bg-elevated overflow-hidden">
-      <div class="skill-fill h-full rounded-full bg-gradient-to-r from-primary via-violet to-cyan" data-level="${s.level}"></div>
-    </div>`;
-  coreWrap.appendChild(row);
+const TO="jainrajay2001@gmail.com",cf=$("cf");
+function msg(){
+  const d=new FormData(cf),n=d.get("name"),e=d.get("email");
+  return{su:"Portfolio enquiry from "+n,body:d.get("message")+"\n\n— "+n+" ("+e+")"};
+}
+cf.addEventListener("submit",ev=>{
+  ev.preventDefault();
+  const m=msg();
+  window.open("https://mail.google.com/mail/?view=cm&fs=1&to="+TO+"&su="+encodeURIComponent(m.su)+"&body="+encodeURIComponent(m.body),"_blank","noopener");
 });
-
-const skillSection = document.getElementById('skills');
-const skillObserver = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if (e.isIntersecting){
-      document.querySelectorAll('.skill-fill').forEach(bar => {
-        bar.style.width = bar.dataset.level + '%';
-      });
-      skillObserver.disconnect();
-    }
-  });
-}, { threshold: 0.3 });
-skillObserver.observe(skillSection);
-
-function chipRow(container, items, hoverClass){
-  items.forEach(name => {
-    const chip = document.createElement('span');
-    chip.className = `font-mono text-xs border border-border rounded-lg px-3 py-1.5 text-muted hover:text-ink ${hoverClass} transition-colors`;
-    chip.textContent = name;
-    container.appendChild(chip);
-  });
-}
-chipRow(document.getElementById('tool-skills'), toolSkills, 'hover:border-violet/50');
-chipRow(document.getElementById('cloud-skills'), cloudSkills, 'hover:border-primary/50');
-
-/* ============ GitHub Projects ============ */
-const GH_USER = 'RajayJain';
-const projectsGrid = document.getElementById('projects-grid');
-
-const projects = [
-  {
-    name: 'Criteo-Marketing-ROI-Attribution-Overview',
-    description: 'Multi-touch marketing attribution — SQL stitches ad impressions and conversions into validated customer journeys, Python tests channel lift with confidence intervals, and Power BI compares six attribution models.',
-    language: 'SQL',
-    stars: 0, forks: 0,
-    tags: ['SQL', 'PostgreSQL', 'Python', 'Power BI'],
-    stats: [
-      { label: 'Conversion journeys stitched', value: '8,571' },
-      { label: 'Channels analyzed', value: '6' },
-      { label: 'Credit held by top 2 channels', value: '39.5%' },
-    ],
-  },
-  {
-    name: 'lendscope-dashboard',
-    description: 'Deployed Streamlit/Plotly loan and card analytics app on synthetic data, with 9 cascading filters and an XGBoost default scorer that bands applicants as Approve, Review or Decline.',
-    language: 'Python',
-    stars: 0, forks: 0,
-    demo: 'https://lendscope-dashboard.streamlit.app/',
-    tags: ['Python', 'Streamlit', 'Plotly', 'XGBoost'],
-    stats: [
-      { label: 'Synthetic customers', value: '15K' },
-      { label: 'Loans', value: '25K' },
-      { label: 'Card transactions', value: '75K' },
-    ],
-  },
-  {
-    name: 'End-to-End-Logistics-Analytics-Samsung-Data-Model',
-    description: 'Star-schema Power BI model (5 dimension and 5 fact tables) with DAX that tracks revenue, margin and perfect-order rate, and exposes carrier delays and supplier lead times.',
-    language: 'Power BI',
-    stars: 0, forks: 0,
-    tags: ['Power BI', 'DAX', 'Star Schema', 'Power Query'],
-    stats: [
-      { label: 'Gross revenue', value: '$186.9M' },
-      { label: 'Profit margin', value: '27.4%' },
-      { label: 'Perfect-order rate', value: '75%' },
-    ],
-  },
-  {
-    name: 'Predictive-Sales-Data-Intelligence',
-    description: 'End-to-end Walmart sales analysis — Python cleans and ships the data, SQL answers 9 business questions with window functions and CTEs.',
-    language: 'Jupyter Notebook',
-    stars: 1, forks: 0,
-    tags: ['Python', 'SQL', 'PostgreSQL', 'ETL'],
-    stats: [
-      { label: 'Clean rows shipped', value: '9,969' },
-      { label: 'Business questions solved', value: '9' },
-      { label: 'Duplicate rows removed', value: '51' },
-    ],
-  },
-  {
-    name: 'Customer_Shopping_Analysis',
-    description: 'Retail behavior analysis across 3,900 purchase records — customer segmentation, subscription impact and product performance, reported in Power BI.',
-    language: 'Jupyter Notebook',
-    stars: 1, forks: 0,
-    tags: ['Python', 'PostgreSQL', 'Power BI', 'EDA'],
-    stats: [
-      { label: 'Purchase records analyzed', value: '3.9K' },
-      { label: 'Avg. purchase amount', value: '$59.76' },
-      { label: 'Avg. satisfaction rating', value: '3.75 / 5' },
-    ],
-  },
-  {
-    name: 'Market-Intelligence-Architecture',
-    description: 'A SQL deep-dive into the data analyst job market — top-paying roles, in-demand skills, and where high demand meets high salary.',
-    language: 'SQL',
-    stars: 1, forks: 1,
-    tags: ['SQL', 'PostgreSQL', 'Job Market'],
-    bars: {
-      caption: 'Postings by required skill',
-      unit: '',
-      items: [
-        { label: 'SQL', value: 7291 },
-        { label: 'Excel', value: 4611 },
-        { label: 'Python', value: 4330 },
-        { label: 'Tableau', value: 3745 },
-        { label: 'Power BI', value: 2609 },
-      ],
-    },
-  },
-  {
-    name: 'Netflix',
-    description: 'Netflix catalog analysis in PostgreSQL — 15 business questions across 8,807 titles: content mix, ratings, genres, countries and directors.',
-    language: 'SQL',
-    stars: 2, forks: 0,
-    tags: ['SQL', 'PostgreSQL', 'CTEs'],
-    bars: {
-      caption: 'Content mix — 8,807 titles',
-      unit: '%',
-      items: [
-        { label: 'Movies', value: 69.6 },
-        { label: 'TV Shows', value: 30.4 },
-      ],
-    },
-  },
-  {
-    name: 'Credit-Risk-and-Portfolio-Analysis',
-    description: 'A bank loan portfolio, evaluated for repayment health, borrower risk and profitability across 38,576 applications — Python EDA plus a Power BI dashboard.',
-    language: 'Jupyter Notebook',
-    stars: 1, forks: 0,
-    tags: ['Python', 'Power BI', 'Risk Analysis'],
-    bars: {
-      caption: 'Good loans vs. bad loans',
-      unit: '%',
-      items: [
-        { label: 'Good loans', value: 86.18 },
-        { label: 'Bad loans', value: 13.82 },
-      ],
-    },
-  },
-  {
-    name: 'Global-Salary-Market-Analysis',
-    description: 'A hands-on Power BI learning journey — Power Query cleaning, star-schema data modeling and DAX measures behind two full analytics dashboards.',
-    language: 'Power Query',
-    stars: 1, forks: 0,
-    tags: ['Power BI', 'DAX', 'Star Schema', 'Power Query'],
-    stats: [
-      { label: 'Dashboards built', value: '2' },
-      { label: 'Modeling approach', value: 'Star schema' },
-    ],
-  },
-  {
-    name: 'Vendor-Performance-Inventory-Analysis-',
-    description: 'End-to-end ETL pipeline analyzing vendor performance, inventory lifecycles, and sales profitability — 10,692 rows across 18 columns, ingested into SQLite and surfaced through a Power BI dashboard.',
-    language: 'Jupyter Notebook',
-    stars: 1, forks: 0,
-    tags: ['Python', 'SQLite', 'Power BI', 'ETL'],
-    stats: [
-      { label: 'Total sales', value: '$441.41M' },
-      { label: 'Gross profit', value: '$134.07M' },
-      { label: 'Profit margin', value: '38.72%' },
-    ],
-  },
-  {
-    name: 'Electric-Vehicle-Population-Analytics',
-    description: 'Interactive Tableau analysis of 150,482 EV registrations — BEV/PHEV mix, range, leading makes, geography and CAFV eligibility across model years 1997–2024.',
-    language: 'Tableau',
-    stars: 1, forks: 0,
-    tags: ['Tableau', 'EDA', 'Dashboard'],
-    stats: [
-      { label: 'EVs analyzed', value: '150,482' },
-      { label: 'BEV mix', value: '77.62%' },
-      { label: 'Avg. electric range', value: '67.88 mi' },
-    ],
-  },
-  {
-    name: 'Supply-Chain-Performance-Intelligence',
-    description: 'End-to-end analysis of 172,765 e-commerce orders — Python profiling and a Random Forest baseline identify late-delivery drivers, reported through Power BI.',
-    language: 'Jupyter Notebook',
-    stars: 1, forks: 0,
-    tags: ['Python', 'Power BI', 'scikit-learn', 'ETL'],
-    stats: [
-      { label: 'Orders analyzed', value: '172,765' },
-      { label: 'Late-delivery rate', value: '54.71%' },
-      { label: 'Total sales', value: '$35.21M' },
-    ],
-  },
-];
-
-const CURATED = new Set(projects.map(p => p.name.toLowerCase()));
-const HIDDEN = new Set(['rajayjain', '.github', 'rajayjain.github.io', 'assets']);
-
-function langColor(lang){
-  const map = { Python: '#4F6EF7', 'Power BI': '#F2C811', SQL: '#22D3EE', DAX: '#8B5CF6', 'Power Query': '#8B5CF6', 'Jupyter Notebook': '#F59E0B', Tableau: '#E97627', JavaScript: '#EAB308', default: '#8B93AC' };
-  return map[lang] || map.default;
-}
-
-function renderProjects(repos){
-  projectsGrid.innerHTML = '';
-  repos.forEach((repo, i) => {
-    const card = document.createElement('div');
-    card.className = 'reveal lift-card glass rounded-2xl p-6 flex flex-col justify-between';
-    card.style.transitionDelay = (i * 60) + 'ms';
-    card.setAttribute('data-repo', repo.name);
-
-    let metricsHtml = '';
-    if (repo.stats && repo.stats.length){
-      metricsHtml = `
-        <div class="grid ${repo.stats.length >= 3 ? 'grid-cols-3' : 'grid-cols-2'} gap-3 mb-4 font-mono">
-          ${repo.stats.map(s => `
-            <div class="border border-border rounded-lg px-2.5 py-2">
-              <div class="text-sm text-ink font-semibold leading-tight">${s.value}</div>
-              <div class="text-[10px] text-muted mt-0.5 leading-tight">${s.label}</div>
-            </div>`).join('')}
-        </div>`;
-    } else if (repo.bars){
-      const max = Math.max(...repo.bars.items.map(b => b.value));
-      metricsHtml = `
-        <div class="mb-4">
-          <div class="font-mono text-[10px] text-muted mb-2 tracking-wide">${repo.bars.caption.toUpperCase()}</div>
-          <div class="space-y-2">
-            ${repo.bars.items.map(b => `
-              <div>
-                <div class="flex justify-between font-mono text-[11px] mb-1">
-                  <span class="text-ink">${b.label}</span><span class="text-muted">${b.value.toLocaleString()}${repo.bars.unit}</span>
-                </div>
-                <div class="h-1.5 rounded-full bg-elevated overflow-hidden">
-                  <div class="proj-bar-fill h-full rounded-full bg-gradient-to-r from-primary via-violet to-cyan" data-level="${(b.value / max * 100).toFixed(1)}" style="width:0%"></div>
-                </div>
-              </div>`).join('')}
-          </div>
-        </div>`;
-    }
-
-    card.innerHTML = `
-      <div>
-        <div class="flex items-start justify-between gap-3 mb-3">
-          <h3 class="font-display font-semibold text-lg leading-snug">${repo.name}</h3>
-          <svg class="shrink-0 opacity-60" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
-        </div>
-        <p class="text-muted text-sm leading-relaxed mb-4">${repo.description}</p>
-        ${metricsHtml}
-        <div class="flex flex-wrap gap-2 mb-4">
-          ${repo.tags.slice(0,4).map(t => `<span class="font-mono text-[11px] border border-border rounded-full px-2.5 py-1 text-muted">${t}</span>`).join('')}
-        </div>
-      </div>
-      <div class="mt-1 flex items-center justify-between">
-        <span class="flex items-center gap-3 font-mono text-[11px] text-muted">
-          <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full" style="background:${langColor(repo.language)}"></span>${repo.language}</span>
-          <span class="flex items-center gap-1" aria-label="stars">★ <span data-stars-count>${repo.stars}</span></span>
-          <span class="flex items-center gap-1" aria-label="forks">
-            <svg width="11" height="11" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"/></svg>
-            <span data-forks-count>${repo.forks}</span>
-          </span>
-        </span>
-        <span class="flex items-center gap-3">${repo.demo ? `<a href="${repo.demo}" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-cyan hover:underline">live demo ↗</a>` : ''}<a href="https://github.com/${GH_USER}/${repo.name}" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-cyan hover:underline">view repo →</a></span>
-      </div>`;
-    projectsGrid.appendChild(card);
-  });
-
-  const cards = projectsGrid.querySelectorAll('.reveal');
-  cards.forEach(c => io.observe(c));
-
-  const barObserver = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting){
-        projectsGrid.querySelectorAll('.proj-bar-fill').forEach(bar => {
-          bar.style.width = bar.dataset.level + '%';
-        });
-        barObserver.disconnect();
-      }
-    });
-  }, { threshold: 0.2 });
-  barObserver.observe(projectsGrid);
-}
-
-renderProjects(projects);
-
-/* ============ GitHub auto-sync ============ */
-async function syncGitHubStats(){
-  try {
-    const res = await fetch(`https://api.github.com/users/${GH_USER}/repos?per_page=100&sort=updated`, {
-      headers: { 'Accept': 'application/vnd.github+json' }
-    });
-    if (!res.ok) return;
-    const live = await res.json();
-    if (!Array.isArray(live)) return;
-
-    const byName = new Map(live.map(r => [r.name.toLowerCase(), r]));
-
-    projectsGrid.querySelectorAll('[data-repo]').forEach(card => {
-      const match = byName.get(card.dataset.repo.toLowerCase());
-      if (!match) return;
-      const stars = card.querySelector('[data-stars-count]');
-      const forks = card.querySelector('[data-forks-count]');
-      if (stars) stars.textContent = match.stargazers_count;
-      if (forks) forks.textContent = match.forks_count;
-      const link = card.querySelector('a[href^="https://github.com/"]');
-      if (link) link.href = match.html_url;
-    });
-
-    const extras = live.filter(r =>
-      !CURATED.has(r.name.toLowerCase()) &&
-      !HIDDEN.has(r.name.toLowerCase()) &&
-      !r.fork &&
-      !r.archived &&
-      r.description
-    );
-    if (extras.length) renderExtraRepos(extras);
-  } catch {
-    /* Rate-limited or offline — curated cards stay as authored. */
-  }
-}
-
-function renderExtraRepos(repos){
-  repos.forEach((repo, i) => {
-    const card = document.createElement('div');
-    card.className = 'reveal lift-card glass rounded-2xl p-6 flex flex-col justify-between';
-    card.style.transitionDelay = (i * 60) + 'ms';
-
-    const topics = (repo.topics || []).slice(0, 4);
-    const tags = topics.length ? topics : [repo.language].filter(Boolean);
-
-    card.innerHTML = `
-      <div>
-        <div class="flex items-start justify-between gap-3 mb-3">
-          <h3 class="font-display font-semibold text-lg leading-snug">${repo.name}</h3>
-          <svg class="shrink-0 opacity-60" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
-        </div>
-        <p class="text-muted text-sm leading-relaxed mb-4">${repo.description}</p>
-        <div class="flex flex-wrap gap-2 mb-4">
-          ${tags.map(t => `<span class="font-mono text-[11px] border border-border rounded-full px-2.5 py-1 text-muted">${t}</span>`).join('')}
-        </div>
-      </div>
-      <div class="mt-1 flex items-center justify-between">
-        <span class="flex items-center gap-3 font-mono text-[11px] text-muted">
-          ${repo.language ? `<span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full" style="background:${langColor(repo.language)}"></span>${repo.language}</span>` : ''}
-          <span class="flex items-center gap-1">★ ${repo.stargazers_count}</span>
-        </span>
-        <a href="${repo.html_url}" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-cyan hover:underline">view repo →</a>
-      </div>`;
-    projectsGrid.appendChild(card);
-    io.observe(card);
-  });
-}
-
-syncGitHubStats();
-
-/* ============ Certifications ============ */
-const ASSETS = 'https://github.com/RajayJain/Assets/blob/main/';
-
-const CV = 'https://coursera.org/verify/';
-const certs = [
-  {
-    name: 'Data Analysis and Visualization with Power BI',
-    issuer: 'Microsoft (Coursera)',
-    description: 'Building analytical visuals in Power BI — choosing the right chart for the question, layering filters, and keeping the story readable.',
-    link: CV + 'KFG57RSWU7S0'
-  },
-  {
-    name: 'Data Modeling in Power BI',
-    issuer: 'Microsoft (Coursera)',
-    description: 'Designing star-schema models, relationships and DAX measures that keep Power BI reports fast and correct.',
-    link: CV + 'DBOGYR7IYCOQ'
-  },
-  {
-    name: 'Extract, Transform and Load Data in Power BI',
-    issuer: 'Microsoft (Coursera)',
-    description: 'Connecting to sources and cleaning and shaping data with Power Query before it reaches the model.',
-    link: CV + 'Q8AUEIVQF9EB'
-  },
-  {
-    name: 'Preparing Data for Analysis with Microsoft Excel',
-    issuer: 'Microsoft (Coursera)',
-    description: 'Cleaning, structuring and preparing data in Excel so it is ready for analysis and reporting.',
-    link: CV + 'NZRY7QMZ2Y5Y'
-  },
-  {
-    name: 'Crash Course on Python',
-    issuer: 'Google (Coursera)',
-    description: 'Python fundamentals for analytics — syntax, core data structures, control flow and automation of repetitive data tasks.',
-    link: CV + 'YFTPXWJGSCBN'
-  },
-  {
-    name: 'Career Essentials in Generative AI by Microsoft & LinkedIn',
-    issuer: 'Microsoft & LinkedIn',
-    description: 'Foundational generative AI literacy — how large language models work, prompt engineering techniques, and responsible AI practices in professional workflows.',
-    link: 'https://www.linkedin.com/learning/certificates/f1bd61a875571d5aa08770680905760586a4c718894e38b811fd8541f2e45d53?trk=share_certificate'
-  },
-  {
-    name: 'SQL',
-    issuer: 'PrepInsta',
-    description: 'Relational querying in depth — joins, aggregations, subqueries and window functions applied to real analytical questions.',
-    link: ASSETS + 'SQL.pdf'
-  },
-  {
-    name: 'Data Analytics',
-    issuer: 'PrepInsta',
-    description: 'End-to-end data analytics foundations — the full lifecycle from framing a business question through collection, cleaning, analysis and reporting.',
-    link: ASSETS + 'Data%20Analytics.pdf'
-  }
-];
-
-const certsGrid = document.getElementById('certs-grid');
-certs.forEach((cert, i) => {
-  const card = document.createElement('div');
-  card.className = 'reveal lift-card glass rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6';
-  card.style.transitionDelay = (i * 100) + 'ms';
-
-  card.innerHTML = `
-    <div>
-      <div class="flex items-center gap-3 mb-3">
-        <span class="font-mono text-[10px] text-cyan border border-cyan/30 bg-cyan/5 rounded-full px-2.5 py-1 uppercase tracking-wider">${cert.issuer}</span>
-      </div>
-      <h3 class="font-display font-semibold text-xl leading-snug mb-2">${cert.name}</h3>
-      <p class="text-muted text-[15px] leading-relaxed max-w-3xl">${cert.description}</p>
-    </div>
-    <div class="shrink-0 mt-2 sm:mt-0">
-      <a href="${cert.link}" target="_blank" rel="noopener noreferrer" class="btn-ghost font-mono text-xs border border-border rounded-xl px-5 py-3 whitespace-nowrap inline-flex items-center gap-2">
-        verify credential
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
-      </a>
-    </div>
-  `;
-  certsGrid.appendChild(card);
-  io.observe(card);
-});
+const A="https://github.com/RajayJain/Assets/blob/main/",V="https://coursera.org/verify/";
+$("certs").innerHTML=[
+["Data Analysis and Visualization with Power BI","Microsoft (Coursera)",V+"KFG57RSWU7S0"],
+["Data Modeling in Power BI","Microsoft (Coursera)",V+"DBOGYR7IYCOQ"],
+["Extract, Transform and Load Data in Power BI","Microsoft (Coursera)",V+"Q8AUEIVQF9EB"],
+["Preparing Data for Analysis with Microsoft Excel","Microsoft (Coursera)",V+"NZRY7QMZ2Y5Y"],
+["Crash Course on Python","Google (Coursera)",V+"YFTPXWJGSCBN"],
+["Career Essentials in Generative AI by Microsoft & LinkedIn","Microsoft & LinkedIn","https://www.linkedin.com/learning/certificates/f1bd61a875571d5aa08770680905760586a4c718894e38b811fd8541f2e45d53?trk=share_certificate"],
+["SQL","PrepInsta",A+"SQL.pdf"],
+["Data Analytics","PrepInsta",A+"Data%20Analytics.pdf"]
+].map(c=>`<div class="cert"><div><small>${c[1]}</small><b>${c[0]}</b></div><a href="${c[2]}" target="_blank" rel="noopener noreferrer">verify</a></div>`).join("");
 </script>
-
 </body>
 </html>
