@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <rect width="120" height="120" rx="24" fill="#001C55"/>
+  <rect x="8" y="8" width="104" height="104" rx="18" fill="none" stroke="#A6E1FA" stroke-width="2.5"/>
+  <text x="60" y="57" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle">MITS</text>
+  <line x1="28" y1="68" x2="92" y2="68" stroke="#0E6BA8" stroke-width="2.5"/>
+  <text x="60" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#A6E1FA" text-anchor="middle" letter-spacing="1">GWALIOR</text>
+</svg>
