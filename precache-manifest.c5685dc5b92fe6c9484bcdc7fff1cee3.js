@@ -1,19 +1,19 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "db458623a1991dd6c0a73540640251f9",
+    "revision": "be41af828d6f33bcd5f63002cea6d4b4",
     "url": "/Main-Portfolio/index.html"
   },
   {
-    "revision": "6a4f8c915559573a9bc5",
+    "revision": "b3e6d30e83d55db9f58b",
     "url": "/Main-Portfolio/static/css/main.5225b6d1.chunk.css"
   },
   {
-    "revision": "d1a0688019a080dbfdf9",
-    "url": "/Main-Portfolio/static/js/2.95bfd41d.chunk.js"
+    "revision": "61b3eff046203afe19fb",
+    "url": "/Main-Portfolio/static/js/2.926f559d.chunk.js"
   },
   {
-    "revision": "6a4f8c915559573a9bc5",
-    "url": "/Main-Portfolio/static/js/main.9ecafde7.chunk.js"
+    "revision": "b3e6d30e83d55db9f58b",
+    "url": "/Main-Portfolio/static/js/main.d314b29b.chunk.js"
   },
   {
     "revision": "aa226509830e143e76ac",
@@ -254,10 +254,6 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "b8ba948796d7ab532673c5ed2f315e74",
     "url": "/Main-Portfolio/static/media/projects_image.b8ba9487.svg"
-  },
-  {
-    "revision": "18b234e2f17bd404097bd6a6834a6aad",
-    "url": "/Main-Portfolio/static/media/puniska_logo.18b234e2.svg"
   },
   {
     "revision": "71408db71465afd742233e4a96f06526",
